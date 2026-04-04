@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alfredo Ignacio (AI) — Mentor de Estratégia</title>
+<style>
+  :root { --blue: #1A5276; --dark: #2C3E50; --light: #F8F9FA; --accent: #2980B9; --border: #DEE2E6; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', -apple-system, Arial, sans-serif; color: #1a1a1a; line-height: 1.65; background: #f5f6f8; }
+  .hero { background: linear-gradient(135deg, var(--dark) 0%, var(--blue) 100%); color: white; padding: 60px 20px 50px; text-align: center; }
+  .hero h1 { font-size: 2.4em; font-weight: 700; margin-bottom: 8px; letter-spacing: -0.5px; }
+  .hero p { font-size: 1.15em; opacity: 0.85; max-width: 620px; margin: 0 auto; }
+  .hero .badge { display: inline-block; background: rgba(255,255,255,0.15); padding: 6px 16px; border-radius: 20px; font-size: 0.85em; margin-top: 16px; }
+  .container { max-width: 800px; margin: -30px auto 40px; padding: 0 20px; }
+  .card { background: white; border-radius: 12px; padding: 32px; margin-bottom: 24px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); border: 1px solid var(--border); }
+  .card h2 { font-size: 1.3em; color: var(--blue); margin-bottom: 16px; padding-bottom: 10px; border-bottom: 2px solid var(--light); }
+  .card h3 { font-size: 1.05em; color: var(--dark); margin: 20px 0 10px; }
+  .card p { margin-bottom: 12px; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin: 20px 0; }
+  .stat { background: var(--light); border-radius: 8px; padding: 16px; text-align: center; }
+  .stat .number { font-size: 1.8em; font-weight: 700; color: var(--blue); display: block; }
+  .stat .label { font-size: 0.8em; color: #666; margin-top: 4px; }
+  .mode-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 16px 0; }
+  .mode { background: var(--light); border-radius: 8px; padding: 12px 16px; border-left: 4px solid var(--accent); }
+  .mode strong { color: var(--dark); font-size: 0.95em; }
+  .mode span { display: block; font-size: 0.85em; color: #555; margin-top: 3px; }
+  ol.steps { counter-reset: step; list-style: none; padding: 0; }
+  ol.steps li { position: relative; padding: 12px 12px 12px 48px; margin-bottom: 10px; background: var(--light); border-radius: 8px; }
+  ol.steps li::before { counter-increment: step; content: counter(step); position: absolute; left: 12px; top: 12px; width: 28px; height: 28px; background: var(--accent); color: white; border-radius: 50%; text-align: center; line-height: 28px; font-weight: 700; font-size: 0.85em; }
+  ul.bullets { list-style: none; padding: 0; }
+  ul.bullets li { position: relative; padding: 10px 12px 10px 28px; margin-bottom: 8px; background: var(--light); border-radius: 8px; }
+  ul.bullets li::before { content: "\2022"; position: absolute; left: 12px; top: 10px; color: var(--accent); font-weight: 700; font-size: 1.2em; }
+  .file-tree { font-family: 'Courier New', monospace; font-size: 0.9em; background: var(--dark); color: #ecf0f1; padding: 20px; border-radius: 8px; line-height: 1.8; }
+  .file-tree .folder { color: #f39c12; }
+  .file-tree .file { color: #2ecc71; }
+  .file-tree .desc { color: #95a5a6; }
+  .highlight-box { background: #eaf4fd; border: 1px solid #b8daff; border-radius: 8px; padding: 16px 20px; margin: 16px 0; }
+  .highlight-box strong { color: var(--blue); }
+  .quote-box { background: #fef9e7; border-left: 4px solid #f39c12; border-radius: 0 8px 8px 0; padding: 16px 20px; margin: 16px 0; font-style: italic; color: #555; }
+  .cta { text-align: center; margin: 30px 0 10px; }
+  .cta a { display: inline-block; background: var(--accent); color: white; padding: 14px 32px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 1.05em; transition: background 0.2s; }
+  .cta a:hover { background: var(--blue); }
+  .footer { text-align: center; padding: 30px 20px; color: #999; font-size: 0.85em; }
+  code { background: #eee; padding: 2px 8px; border-radius: 4px; font-size: 0.9em; }
+  table.clean { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.92em; }
+  table.clean th { background: var(--dark); color: white; padding: 10px 14px; text-align: left; font-weight: 600; }
+  table.clean td { padding: 10px 14px; border-bottom: 1px solid var(--border); }
+  table.clean tr:nth-child(even) { background: var(--light); }
+  @media (max-width: 600px) { .hero h1 { font-size: 1.8em; } .mode-grid { grid-template-columns: 1fr; } .stats { grid-template-columns: repeat(2, 1fr); } }
+</style>
+</head>
+<body>
+<div class="hero">
+  <h1>Alfredo Ignacio (AI)</h1>
+  <p>Mentor de Estratégia com Inteligência Artificial para o Exame do Executive MBA — Porto Business School</p>
+  <div class="badge">High Vibe 6 · Group 2 — Prof. Luís Filipe Reis — Exame 9 de Abril de 2026</div>
+</div>
+<div class="container">
+  <div class="card">
+    <h2>1. O que é o Alfredo Ignacio?</h2>
+    <p>O Alfredo Ignacio (AI) é um agente de inteligência artificial construído sobre o Claude (Anthropic), concebido como mentor especializado na preparação para o exame de Estratégia do Executive MBA da Porto Business School. O nome é uma homenagem à própria sigla — AI — reforçando o papel da inteligência artificial como ferramenta de estudo e indo de encontro ao desafio lançado pelo Luís Reis, de alargar conhecimentos para além dos frameworks da disciplina.</p>
+    <p>O agente funciona nas plataformas <strong>Claude Code</strong> (terminal) e <strong>Claude Cowork</strong> (interface gráfica de ambiente de trabalho), com acesso direto a uma base de dados SQLite contendo todo o conhecimento da disciplina:</p>
+    <div class="stats">
+      <div class="stat"><span class="number">36</span><span class="label">Frameworks</span></div>
+      <div class="stat"><span class="number">42</span><span class="label">Casos resolvidos</span></div>
+      <div class="stat"><span class="number">47</span><span class="label">Termos do Professor</span></div>
+      <div class="stat"><span class="number">7</span><span class="label">Empresas</span></div>
+      <div class="stat"><span class="number">21</span><span class="label">Ligações inter-framework</span></div>
+    </div>
+  </div>
+  <div class="card">
+    <h2>2. Contexto e Origem</h2>
+    <p>O Alfredo Ignacio resultou do processo de mentoria do colega <strong>Simão Curval</strong>, entusiasta de modelos de inteligência artificial e criação de agentes. Em serões bem passados, o Simão foi partilhando diferentes formas e descobertas no modelo de construção do seu próprio agente — o <strong><em>Duarte</em></strong> — um agente desenhado para rever respostas de exame de forma sistemática, identificando falhas, erros terminológicos e lacunas nos frameworks, com o objetivo de maximizar a pontuação. O Simão ajudou a desbravar caminho tanto no Claude (Cowork e Code) como noutras ferramentas, o que foi determinante para definir a arquitetura do Alfredo, a estrutura da base de dados e o sistema de validação automática.</p>
+    <p>O Alfredo assume o papel de <strong>mentor executivo</strong> — rigoroso mas construtivo, pensado para garantir que o aluno compreende a estratégia e consegue aplicar os frameworks com autonomia. A persona foi inspirada num ex-partner de consultoria com 20 anos de experiência (McKinsey, Bain).</p>
+  </div>
+  <div class="card">
+    <h2>3. Como Funciona</h2>
+    <p>O agente opera em 7 modos distintos, selecionados conforme a necessidade do aluno:</p>
+    <div class="mode-grid">
+      <div class="mode"><strong>MENTOR</strong><span>Explica um framework com a terminologia do Professor e aplica-o a um caso real</span></div>
+      <div class="mode"><strong>REVIEW</strong><span>Pontua uma resposta em 5 dimensões, identifica erros e sugere melhorias concretas</span></div>
+      <div class="mode"><strong>RESOLVER</strong><span>Gera resposta no formato Passo 1/2/3 com validação automática (limiar: 90/100)</span></div>
+      <div class="mode"><strong>SIMULAR</strong><span>Gera enunciado realista e avalia a resposta do aluno com feedback imediato</span></div>
+      <div class="mode"><strong>VALIDAR</strong><span>Cruza uma resposta contra todas as fontes da base de dados</span></div>
+      <div class="mode"><strong>OPTIMIZAR</strong><span>Reescreve secções fracas, atualiza a base de dados e volta a validar</span></div>
+      <div class="mode"><strong>COMPARAR</strong><span>Cruza padrões entre empresas e identifica paralelos transferíveis</span></div>
+    </div>
+    <div class="highlight-box">
+      <strong>No dia do exame,</strong> o modo RESOLVER opera em tempo real: o aluno cola a pergunta, o agente consulta a base de dados, adapta o caso pré-resolvido ao enunciado exato e entrega a resposta limpa — pronta a transcrever — em menos de 30 segundos.
+    </div>
+  </div>
+  <div class="card">
+    <h2>4. Arquitetura Técnica</h2>
+    <p>A base de conhecimento está organizada em 3 camadas:</p>
+    <ol class="steps">
+      <li><strong>Base de Dados SQLite (strategy.db)</strong> — Fonte primária com 10 tabelas: frameworks, casos resolvidos, terminologia, empresas, ligações inter-framework e tipos de questão. O agente executa consultas SQL em tempo real para cada resposta.</li>
+      <li><strong>Artigos originais (Casos/)</strong> — 7 artigos com dados reais de cada empresa (receitas, investimentos, factos-chave), consultados quando são necessários números concretos.</li>
+      <li><strong>Ficheiros Markdown (knowledge/)</strong> — Camada de segurança com notas de aula, frameworks detalhados e base geral da disciplina, utilizada quando a base de dados não está disponível.</li>
+    </ol>
+    <p>O comportamento do agente é definido por um ficheiro de instruções (<strong>CLAUDE.md</strong>) com cerca de 1.500 linhas, que especifica a persona, os modos de operação, os formatos obrigatórios por framework, a terminologia do Professor, o sistema de validação automática e as regras invioláveis.</p>
+  </div>
+  <div class="card">
+    <h2>5. Sistema de Qualidade</h2>
+    <p>Toda resposta gerada é automaticamente avaliada em 5 dimensões:</p>
+    <table class="clean">
+      <thead><tr><th>Dimensão</th><th>Peso</th><th>O que avalia</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Formato</strong></td><td>25%</td><td>Estrutura Passo 1/2/3, tabelas corretas, formato do tipo de questão</td></tr>
+        <tr><td><strong>Dados</strong></td><td>25%</td><td>Números reais do caso, Arquitetura Financeira visível, ausência de afirmações vagas</td></tr>
+        <tr><td><strong>Frameworks</strong></td><td>25%</td><td>Frameworks corretos para o tipo, formato obrigatório respeitado, ligações entre frameworks</td></tr>
+        <tr><td><strong>Tipo de Questão</strong></td><td>15%</td><td>Elementos obrigatórios presentes, elementos proibidos evitados, papel assumido</td></tr>
+        <tr><td><strong>Terminologia</strong></td><td>10%</td><td>Termos do Professor utilizados corretamente (ex.: Porter+, não "5 Forças")</td></tr>
+      </tbody>
+    </table>
+    <div class="highlight-box">
+      <strong>Limiar de aprovação: 90/100 (EXAM-READY).</strong> Abaixo desse valor, o agente corrige a resposta e volta a validá-la automaticamente, num máximo de 3 iterações. Este mecanismo assegura rigor analítico, precisão terminológica e dados quantificados em cada resposta entregue ao aluno.
+    </div>
+  </div>
+  <div class="card">
+    <h2>6. Conclusão e nota de agradecimento</h2>
+    <p>O Alfredo Ignacio não substitui o estudo, mas a sua construção foi um processo de aprendizagem e partilha entre colegas, que traduz o espírito tão característico do EMBA em que <strong>"ninguém fica para trás"</strong>. A construção do agente, por si só, obrigou a sistematizar o conhecimento da disciplina, a estruturar frameworks em formato acionável, a codificar a terminologia do Luís e a conceber um sistema com validação automática.</p>
+    <div class="quote-box">Agradecimento especial ao Simão Curval, cuja partilha generosa do modelo do Duarte e orientação nas plataformas Claude tornaram este projeto possível.</div>
+  </div>
+  <div class="card">
+    <h2>7. Como Utilizar e Partilhar o Agente</h2>
+    <p>O Alfredo Ignacio pode ser utilizado de duas formas:</p>
+    <h3>Opção A — Claude Cowork (recomendada para o dia do exame)</h3>
+    <ol class="steps">
+      <li>Abrir a aplicação <strong>Claude Desktop</strong> (versão com Cowork activo).</li>
+      <li>Iniciar uma nova sessão em modo <strong>Cowork</strong>.</li>
+      <li>Seleccionar a pasta <strong>Alfredo Ignacio</strong> como directório de trabalho (contém o CLAUDE.md, a strategy.db e as restantes pastas).</li>
+      <li>O agente inicia-se automaticamente com a persona do Alfredo Ignacio e acesso à base de dados.</li>
+      <li>Colar a pergunta de exame no chat. A resposta é gerada em menos de 30 segundos.</li>
+    </ol>
+    <h3>Opção B — Claude Code (terminal)</h3>
+    <ul class="bullets">
+      <li>Navegar para a pasta do projecto: <code>cd "Alfredo Ignacio"</code></li>
+      <li>Executar: <code>claude</code> — o agente detecta o CLAUDE.md e activa-se.</li>
+      <li>Interagir directamente no terminal com os mesmos 7 modos.</li>
+    </ul>
+    <h3>Estrutura da pasta</h3>
+    <div class="file-tree">
+      <span class="folder">Alfredo Ignacio/</span><br>
+      &nbsp;&nbsp;<span class="file">CLAUDE.md</span> <span class="desc">— Instruções do agente (~1.500 linhas) — persona, modos, regras</span><br>
+      &nbsp;&nbsp;<span class="file">strategy.db</span> <span class="desc">— Base de dados SQLite com todo o conhecimento da disciplina</span><br>
+      &nbsp;&nbsp;<span class="folder">Casos/</span> <span class="desc">— 7 artigos originais com dados reais de cada empresa</span><br>
+      &nbsp;&nbsp;<span class="folder">knowledge/</span> <span class="desc">— Ficheiros Markdown de apoio (frameworks, terminologia, aulas)</span><br>
+      &nbsp;&nbsp;<span class="folder">Respostas/</span> <span class="desc">— Respostas geradas pelo agente em formato HTML</span>
+    </div>
+    <h3>Partilhar o agente</h3>
+    <p>Para partilhar o Alfredo Ignacio com outro colega, basta copiar a pasta completa (incluindo CLAUDE.md, strategy.db, Casos/ e knowledge/). O destinatário só precisa de ter acesso ao Claude Desktop com Cowork ou ao Claude Code. Não é necessária instalação adicional — o agente activa-se automaticamente ao seleccionar a pasta.</p>
+    <h3>Requisitos</h3>
+    <ul class="bullets">
+      <li>Conta Claude com acesso a Cowork (versão desktop) ou Claude Code (terminal)</li>
+      <li>Pasta completa do Alfredo Ignacio (CLAUDE.md + strategy.db + Casos/ + knowledge/)</li>
+      <li>Sem necessidade de instalar software adicional, extensões ou dependências</li>
+    </ul>
+  </div>
+  <div class="cta"><a href="https://claude.ai" target="_blank">Aceder ao Claude</a></div>
+</div>
+<div class="footer">
+  Alfredo Ignacio (AI) — High Vibe 6 · Group 2<br>
+  Executive MBA — Porto Business School — Estratégia 2025/26
+</div>
+</body>
+</html>
